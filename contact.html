@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sow & Grow</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <img src="https://images.unsplash.com/photo-1470058869958-2a77a6a7bb73?auto=format&fit=crop&w=1920&q=80" class="main-bg-img" alt="Contact Background">
+
+    <nav>
+        <a href="index.html" class="logo">🌿 SOW & GROW</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="boxes.html">Boxes</a></li>
+            <li><a href="advice.html">Advice</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-page-container">
+        <div class="contact-info" data-aos="fade-right">
+            <h1>Get In Touch</h1>
+            <p>Our botanical experts are ready to help you grow your dream garden.</p>
+            <div class="info-details">
+                <p><strong>Email:</strong> hello@sowandgrow.com</p>
+                <p><strong>Hours:</strong> Mon - Fri, 9am - 5pm</p>
+            </div>
+        </div>
+
+        <div class="contact-form-wrapper" data-aos="fade-left">
+            <form id="contactForm" class="pro-form">
+                <div class="input-field">
+                    <label>Your Name</label>
+                    <input type="text" id="name" required placeholder="Enter your name">
+                </div>
+                <div class="input-field">
+                    <label>Email Address</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+                <div class="input-field">
+                    <label>Message</label>
+                    <textarea id="message" rows="5" required placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn-pro">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+    <footer class="pro-footer-small">
+    <div class="footer-container-small">
+        <div class="footer-brand-mini">
+            <span class="logo-small">🌿 SOW & GROW</span>
+            <p>Bringing nature to your doorstep.</p>
+        </div>
+        
+        <ul class="footer-links-mini">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="boxes.html">Boxes</a></li>
+            <li><a href="advice.html">Advice</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="footer-copy-mini">
+            <p>&copy; 2026 Sow & Grow</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
